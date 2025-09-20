@@ -1,0 +1,86 @@
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.todo-container {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-group input, 
+.form-group button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+#taskInput {
+  flex: 2;
+}
+
+#dateInput {
+  flex: 1;
+}
+
+#addBtn {
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #475569;
+  color: white;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+
+button:hover {
+  background: #64748b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #334155;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #1e293b;
+}
